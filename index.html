@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4P Car Dealer | Import & Export Cars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">4P CAR DEALER</div>
+    <nav>
+      <a href="#cars">Cars</a>
+      <a href="#process">Import Process</a>
+      <a href="#contact">Contact</a>
+      <a href="admin.html" class="btn">Admin</a>
+    </nav>
+  </div>
+</header>
+
+<section class="slider">
+  <div class="slide active">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+    <div class="overlay">
+      <h1>Import & Export Cars Worldwide</h1>
+      <p>Japan • UAE • UK • Pakistan</p>
+      <a href="#cars" class="btn">View Cars</a>
+    </div>
+  </div>
+</section>
+
+<section id="cars">
+<h2>Featured Cars</h2>
+<div class="grid">
+  <div class="car" onclick="openModal()">
+    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+    <h3>Honda Civic</h3>
+    <p>Local / Import</p>
+  </div>
+  <div class="car" onclick="openModal()">
+    <img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f">
+    <h3>Toyota Land Cruiser</h3>
+    <p>Import</p>
+  </div>
+</div>
+</section>
+
+<section id="process">
+<h2>Import Process</h2>
+<ul class="timeline">
+  <li>Select Car</li>
+  <li>Shipping</li>
+  <li>Custom Clearance</li>
+  <li>Delivery</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Karachi, Pakistan</p>
+<p>📞 +92 332 3005160</p>
+<p>✉️ 4p.cardealer@gmail.com</p>
+<a class="btn" href="https://wa.me/923323005160">WhatsApp</a>
+</section>
+
+<footer>
+© 2025 4P Car Dealer
+</footer>
+
+<div id="modal">
+  <div class="modal-box">
+    <h3>Car Details</h3>
+    <p>Engine • Year • Mileage • Price</p>
+    <button onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "s1",
+    "customerName": "Ahmed Khan",
+    "phone": "+92 300 1234567",
+    "email": "ahmed@example.com",
+    "vehicleMake": "Toyota",
+    "vehicleModel": "Yaris",
+    "vehicleYear": 2021,
+    "askingPrice": 4200000,
+    "mileage": 35000,
+    "fuelType": "Petrol",
+    "transmission": "CVT",
+    "color": "White",
+    "condition": "Used - Excellent",
+    "city": "Lahore",
+    "description": "Toyota Yaris ATIV CVT, single owner, company maintained. No accident history, all genuine parts. Registered in Lahore.",
+    "images": ["/images/placeholder-car.svg"],
+    "status": "pending",
+    "createdAt": "2024-02-08T10:00:00Z"
+  }
+]

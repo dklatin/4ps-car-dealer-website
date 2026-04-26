@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e2e8f0"/>
+  <g transform="translate(400,250)">
+    <rect x="-120" y="-30" width="240" height="80" rx="20" fill="#94a3b8"/>
+    <rect x="-160" y="10" width="320" height="50" rx="10" fill="#64748b"/>
+    <circle cx="-100" cy="60" r="25" fill="#334155"/>
+    <circle cx="-100" cy="60" r="12" fill="#94a3b8"/>
+    <circle cx="100" cy="60" r="25" fill="#334155"/>
+    <circle cx="100" cy="60" r="12" fill="#94a3b8"/>
+    <rect x="-80" y="-25" width="60" height="30" rx="5" fill="#cbd5e1"/>
+    <rect x="20" y="-25" width="60" height="30" rx="5" fill="#cbd5e1"/>
+  </g>
+  <text x="400" y="180" text-anchor="middle" font-family="system-ui" font-size="18" fill="#64748b">Vehicle Image</text>
+</svg>
